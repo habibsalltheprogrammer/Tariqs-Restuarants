@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact & Reservations — Tariq's Resort & Restaurant</title>
+<meta name="description" content="Contact and reservation details for Tariq's Resort & Restaurant, Hawa's Cove, Rosint, Lungi, Sierra Leone.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,400;9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<nav id="nav">
+  <a href="index.html" class="logo">Tariq's<span>Resort &amp; Restaurant</span></a>
+  <div class="nav-links" id="navLinks">
+    <a href="about.html" data-page="about.html">About</a>
+    <a href="stays.html" data-page="stays.html">Bungalows</a>
+    <a href="amenities.html" data-page="amenities.html">Amenities</a>
+    <a href="gallery.html" data-page="gallery.html">Gardens</a>
+    <a href="contact.html" data-page="contact.html" class="nav-cta">Reserve</a>
+  </div>
+  <button class="menu-btn" id="menuBtn" aria-label="Toggle menu">☰</button>
+</nav>
+
+<header class="page-header">
+  <div class="wrap">
+    <div class="eyebrow"><span class="dash"></span><span class="mono">Get in touch</span></div>
+    <h1>Come find the cove</h1>
+    <p class="lede">Hawa's Cove sits off Airport-Ferry Road in Rosint, Lungi — a short drive from Freetown International Airport and the ferry crossing to Freetown itself.</p>
+    <div class="crumb"><a href="index.html">Home</a> / Contact</div>
+  </div>
+</header>
+
+<section class="on-shell tight">
+  <div class="wrap">
+    <div class="contact-grid">
+      <div class="contact-info reveal">
+        <span class="mono">Reach us directly</span>
+        <h2 style="margin-top:14px;">However suits you</h2>
+        <p style="margin-top:20px;">For arrivals within 24 hours, WhatsApp or the local line will get the fastest response — the front desk checks both throughout the day.</p>
+        <div class="contact-list">
+          <div><span class="ic">📍</span><span>Hawa's Cove, Rosint, Lungi, Sierra Leone</span></div>
+          <a href="tel:+23278764848"><span class="ic">📞</span><span>+232 78 764848 <span class="mono" style="display:block;color:rgba(21,34,32,0.5);margin-top:2px;">Local line</span></span></a>
+          <a href="tel:+13015186170"><span class="ic">☎</span><span>+1 301 518 6170 <span class="mono" style="display:block;color:rgba(21,34,32,0.5);margin-top:2px;">US line</span></span></a>
+          <a href="https://wa.me/23278764848" target="_blank" rel="noopener"><span class="ic">💬</span><span>Message on WhatsApp</span></a>
+        </div>
+        <div class="map-embed">
+          <svg viewBox="0 0 400 250" xmlns="http://www.w3.org/2000/svg">
+            <rect width="400" height="250" fill="#0d2523"/>
+            <path d="M0,180 Q100,150 200,175 T400,160 V250 H0Z" fill="#1e4d3f"/>
+            <path d="M0,210 Q100,195 200,205 T400,195 V250 H0Z" fill="#153a30"/>
+            <circle cx="230" cy="120" r="6" fill="#e2672a"/>
+            <path d="M230,120 m0,-16 a16,16 0 1,0 0.1,0" fill="none" stroke="#e2672a" stroke-width="2"/>
+            <text x="245" y="124" fill="#ece1c8" font-family="IBM Plex Mono, monospace" font-size="11">Hawa's Cove</text>
+            <path d="M20,40 L230,120" stroke="#ece1c8" stroke-opacity="0.3" stroke-dasharray="4 4"/>
+            <text x="20" y="35" fill="#ece1c8" font-family="IBM Plex Mono, monospace" font-size="10" opacity="0.6">Freetown Intl. Airport</text>
+          </svg>
+        </div>
+      </div>
+      <div class="form-card reveal">
+        <h3>Request a reservation</h3>
+        <span class="mono">We reply within one business day</span>
+        <form id="resForm">
+          <div class="field"><label>Full name</label><input type="text" required placeholder="Your name"></div>
+          <div class="field-row">
+            <div class="field"><label>Check in</label><input type="date" required></div>
+            <div class="field"><label>Check out</label><input type="date" required></div>
+          </div>
+          <div class="field">
+            <label>Stay type</label>
+            <select>
+              <option>King Bungalow</option>
+              <option>Cove Suite Bungalow</option>
+              <option>Overnight Layover</option>
+            </select>
+          </div>
+          <div class="field"><label>Note (flight time, guests, requests)</label><textarea rows="3" placeholder="Optional"></textarea></div>
+          <button type="submit" class="btn btn-primary">Send request →</button>
+        </form>
+        <div class="form-note">For arrivals within 24 hours, WhatsApp or call the local line directly for the fastest response.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="foot-brand">Tariq's Resort &amp; Restaurant</div>
+        <div class="foot-note">Hawa's Cove, Rosint, Lungi, Sierra Leone — an independent, eco-conscious retreat near Freetown International Airport.</div>
+      </div>
+      <div class="foot-cols">
+        <div class="foot-col">
+          <span class="mono">Explore</span>
+          <a href="about.html">About</a>
+          <a href="stays.html">Bungalows</a>
+          <a href="amenities.html">Amenities</a>
+          <a href="gallery.html">Gardens</a>
+        </div>
+        <div class="foot-col">
+          <span class="mono">Reach us</span>
+          <a href="tel:+23278764848">+232 78 764848</a>
+          <a href="https://wa.me/23278764848" target="_blank" rel="noopener">WhatsApp</a>
+          <a href="contact.html">Contact page</a>
+        </div>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 Tariq's Resort &amp; Restaurant. All rights reserved.</span>
+      <span>Hawa's Cove, Rosint, Lungi, Sierra Leone</span>
+    </div>
+  </div>
+</footer>
+
+<a class="wa-float" href="https://wa.me/23278764848" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+  <svg width="26" height="26" viewBox="0 0 24 24" fill="none"><path d="M12 2a10 10 0 00-8.5 15.2L2 22l4.9-1.5A10 10 0 1012 2z" fill="#0d2523"/><path d="M8.5 7.5c.3-.6.6-.6.9-.6h.7c.2 0 .5 0 .7.5s.8 1.9.9 2 .1.3 0 .5c-.1.2-.2.3-.4.5s-.4.4-.5.6c-.2.2-.4.4-.2.7.2.4 1 1.6 2.1 2.5 1.4 1.2 2 1.4 2.3 1.5.3.1.5.1.6-.1s.6-.7.8-1c.2-.2.4-.2.6-.1s1.7.8 2 1c.3.1.5.2.6.3.1.2.1 1-.3 1.9-.4.9-2 1.7-2.8 1.8-.7.1-1.6.2-5.2-1.1-4.4-1.7-7.2-6.2-7.4-6.5-.2-.3-1.5-2-1.5-3.7 0-1.8.9-2.6 1.3-3z" fill="#faf6ec"/></svg>
+</a>
+
+<script src="script.js"></script>
+</body>
+</html>
